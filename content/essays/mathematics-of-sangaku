@@ -5,9 +5,7 @@ image: https://iiif.dc.library.northwestern.edu/iiif/3/138a94b0-175a-4152-98c7-d
 navigation: "essays"
 referencedManifests:
 ---
-
-
-<Container>
+# What makes the mathematics of sangaku special?
 
 ## What makes the mathematics of sangaku special?
 
@@ -124,4 +122,3 @@ We present them using modern notation on the Geogebra platform.
   </a>
 </div>
 
-</Container>
