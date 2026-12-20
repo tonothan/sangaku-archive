@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[7690],{7690:function(e){e.exports=JSON.parse('[{"path":"/essays","text":"A quick guide to the Sangaku Archive"},{"path":"/essays/mathematics-of-sangaku","text":"What makes the mathematics of sangaku special?"},{"path":"/essays/sample-problem","text":"Sample content to test features"}]')}}]);
