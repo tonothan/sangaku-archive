@@ -1,0 +1,125 @@
+---
+title: What makes the mathematics of sangaku special?
+description: This is a draft, to appear as exposition on the Sangaku Archive
+image: https://iiif.dc.library.northwestern.edu/iiif/3/138a94b0-175a-4152-98c7-df58661ce7d5/950,520,7100,4740/!1200,630/0/default.jpg
+---
+
+
+<Container>
+
+## What makes the mathematics of sangaku special?
+
+### Framed calculations
+
+Sangaku problems—typically, but not always, geometric in nature—are products of
+the broader practice of traditional Japanese mathematics, also
+known today as *wasan*, which experienced peak activity during the Edo period
+(1603–1868). The mathematical writing on sangaku tablets is often
+terse; for each problem, a statement is given, as well as the answer and a
+technique (a formula, of sorts) the author used to arrive at the answer. However,
+the tablets typically lack anything resembling a completely worked-out
+solution. Thus, much of our knowledge of wasan comes from Edo-period
+books and manuscripts in which mathematicians wrote more expansively
+about their problem-solving processes. Sangaku tablets, while incomplete
+as mathematical communication devices, might better be viewed as a kind
+of social medium, both an outcome and a driver of the mathematical culture
+that made wasan such a powerful force.
+
+### A strand within the history of mathematics
+
+Like any other academic discipline, mathematics in the 18th and 19th
+centuries was not the global field of study that it is today. Rather than a
+slowly expanding monolith of interconnected logical statements about numbers and shapes,
+ mathematics was then (as it had been for millenia) practiced
+ very differently depending on geographic location. Techniques used
+in one part of the world might not be known elsewhere, and any instance
+of progress (e.g., a new algorithm for solving a type of problem) faced steep
+obstacles to
+transmission between groups due to linguistic, notational, and cultural barriers.
+The very purpose of mathematics (why learn it? how does it benefit
+us?) varied widely, as it still does today. Even within Edo period Japan,
+motivations for studying math were different for merchants (who might be
+interested in fast abacus calculations), calendar-makers (whose astronomical 
+observations required precise calculations of arc lengths and π), and the
+pure mathematicians often associated with wasan, who favored aesthetics
+over utilitarian applications. Notably, two of the most influential mathematicians
+from this period dwelled in the intersection of the latter two categories:
+Seki Takakazu (?–1708), frequently viewed as the father of wasan,
+and his star pupil Takebe Katahiro (1664–1739).
+
+### Unique characteristics
+
+Viewed from afar, 18th and 19th century Japan was just another place
+and time where math was practiced: people created and solved problems,
+developed techniques and abstract ideas, and taught others. Upon zooming
+in, however, wasan appears as a remarkable thread in this larger tapestry
+of math history. Three factors are especially important:
+
+- Chinese mathematics, as it existed around the beginning of the 17th
+century, formed the foundation of wasan. Early Chinese imports included
+ the abacus (*soroban* in Japanese) and the *sangi* computing rod
+system, in addition to several influential written works.
+- Due to an isolationist government, Edo-period Japan had little intellectual
+contact with the rest of the world, though there are notable
+mathematical exceptions.
+- Japan had a vibrant math culture with competing schools and rival scholars.
+While popular textbooks existed (e.g., Yoshida Mitsuyoshi’s *Jinkōki*),
+advanced mathematical techniques were often considered closely-held secrets.
+
+As a result, wasan became a (nearly) closed system of mathematical innovation,
+which advanced far beyond its Chinese origins. Indeed, wasan
+mathematicians were able to solve very difficult problems without the tools
+of their European counterparts—tools that we take for granted today, as
+they are ubiquitous in classrooms around the world.
+
+### Five illustrative sangaku problems
+
+The five sangaku problems below help illustrate wasan’s position relative
+to its Chinese foundations, as well as contrasting approaches between traditional
+practitioners (also known as *wasanka*) and mathematicians of today.
+We present them using modern notation on the Geogebra platform.
+
+
+<div style={{ display: "flex", overflowX: "auto", gap: "1rem", paddingBottom: "0.75rem", marginTop: "2rem", marginBottom: "2rem", scrollSnapType: "x mandatory", WebkitOverflowScrolling: "touch" }}>
+  <a href="https://www.geogebra.org/m/vp4rbsjk#material/vjfa57rc" target="_blank" rel="noopener noreferrer" style={{ flexShrink: 0, scrollSnapAlign: "start" }}>
+    <img
+      src="https://iiif.dc.library.northwestern.edu/iiif/3/138a94b0-175a-4152-98c7-df58661ce7d5/full/,400/0/default.jpg"
+      alt="Sangaku of Rakumanji Temple, Chiba, 1886"
+      style={{ width: "auto", height: "200px", display: "block" }} 
+    />
+  </a>
+
+  <a href="https://www.geogebra.org/m/vp4rbsjk#material/rnudk8bc" target="_blank" rel="noopener noreferrer" style={{ flexShrink: 0, scrollSnapAlign: "start" }}>
+    <img
+      src="https://iiif.dc.library.northwestern.edu/iiif/3/afd09251-4e1e-4a79-a023-bebe05dceeb2/full/,400/0/default.jpg"
+      alt="Sangaku" 
+      style={{ width: "auto", height: "200px", display: "block" }}
+    />
+  </a>
+
+  <a href="https://www.geogebra.org/m/vp4rbsjk#material/kupmnmxe" target="_blank" rel="noopener noreferrer" style={{ flexShrink: 0, scrollSnapAlign: "start" }}>
+    <img
+      src="https://iiif.dc.library.northwestern.edu/iiif/3/3c3d146e-a3fb-408b-a681-e41a5ff6c784/full/,400/0/default.jpg"
+      alt="Description 3" 
+      style={{ width: "auto", height: "200px", display: "block" }}
+    />
+  </a>
+
+  <a href="https://www.geogebra.org/m/vp4rbsjk#material/wqtt9ewp" target="_blank" rel="noopener noreferrer" style={{ flexShrink: 0, scrollSnapAlign: "start" }}>
+    <img
+      src="https://iiif.dc.library.northwestern.edu/iiif/3/dbe9423b-3c21-427e-b1c9-a43bba04936c/full/,400/0/default.jpg" 
+      alt="Description 4" 
+      style={{ width: "auto", height: "200px", display: "block" }}
+    />
+  </a>
+
+  <a href="https://www.geogebra.org/m/vp4rbsjk#material/fcbucdtz" target="_blank" rel="noopener noreferrer" style={{ flexShrink: 0, scrollSnapAlign: "start" }}>
+    <img
+      src="https://iiif.dc.library.northwestern.edu/iiif/3/ca845c04-00e7-4ee2-bcf0-c372ab541b79/full/,400/0/default.jpg" 
+      alt="Description 5" 
+      style={{ width: "auto", height: "200px", display: "block" }}
+    />
+  </a>
+</div>
+
+</Container>
