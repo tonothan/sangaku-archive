@@ -1,14 +1,14 @@
 [
+   {
+    "path": "/essays",
+    "text": "A quick guide to the Sangaku Archive"
+  }, 
   {
     "path": "/essays/mathematics-of-sangaku",
     "text": "What makes the mathematics of sangaku special?"
-  },
-  {
-    "path": "/essays",
-    "text": "What makes the mathematics of sangaku special?"
-  },  
+  }, 
   {
     "path": "/essays/mishima-sangaku",
-    "text": "神奈川　三島神社算額第四問"
+    "text": "A solution to a sangaku problem"
   }
 ]
